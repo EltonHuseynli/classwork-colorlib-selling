@@ -1,0 +1,661 @@
+* {
+  padding: 0;
+  margin: 0;
+  -webkit-box-sizing: border-box;
+          box-sizing: border-box;
+}
+
+header {
+  width: 100%;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: center;
+      -ms-flex-pack: center;
+          justify-content: center;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+}
+
+header .container {
+  width: 80%;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: column;
+          flex-direction: column;
+}
+
+header .container .top {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: justify;
+      -ms-flex-pack: justify;
+          justify-content: space-between;
+  height: 50px;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+}
+
+header .container .top .logo {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  font-size: 23px;
+  border-radius: 50px;
+}
+
+header .container .top .numandmail i {
+  color: orangered;
+}
+
+header .container .top .icon {
+  display: none;
+}
+
+header .container .bottom {
+  width: 98%;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: justify;
+      -ms-flex-pack: justify;
+          justify-content: space-between;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  height: 70px;
+}
+
+header .container .bottom nav {
+  width: 50%;
+}
+
+header .container .bottom nav ul {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: justify;
+      -ms-flex-pack: justify;
+          justify-content: space-between;
+  list-style: none;
+}
+
+header .container .bottom nav ul a {
+  text-decoration: none;
+  color: black;
+}
+
+header .container .bottom .bars {
+  display: none;
+}
+
+#leadership {
+  width: 100%;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: center;
+      -ms-flex-pack: center;
+          justify-content: center;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+}
+
+#leadership .container {
+  width: 80%;
+}
+
+#leadership .container .head {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: column;
+          flex-direction: column;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  margin-bottom: 30px;
+}
+
+#leadership .container .head h3 {
+  font-family: Mulish;
+  font-weight: 700;
+  font-size: 13px;
+  line-height: 16px;
+  color: #adb5bd;
+}
+
+#leadership .container .head h2 {
+  font-family: Mulish;
+  font-weight: 900;
+  font-size: 40px;
+  line-height: 48px;
+  color: black;
+}
+
+#leadership .container .container-cards {
+  width: 100%;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: center;
+      -ms-flex-pack: center;
+          justify-content: center;
+}
+
+#leadership .container .container-cards .container-card {
+  width: 33%;
+}
+
+#leadership .container .container-cards .container-card .img {
+  width: 100%;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: center;
+      -ms-flex-pack: center;
+          justify-content: center;
+}
+
+#leadership .container .container-cards .container-card .img img {
+  width: 60%;
+}
+
+#leadership .container .container-cards .container-card .text {
+  text-align: center;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: column;
+          flex-direction: column;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  gap: 15px;
+  margin-top: 10px;
+}
+
+#leadership .container .container-cards .container-card .text h3 {
+  font-family: Mulish;
+  font-weight: 500;
+  font-size: 18px;
+  line-height: 22px;
+  color: gray;
+}
+
+#leadership .container .container-cards .container-card .text .p {
+  font-family: Mulish;
+  font-weight: 400;
+  font-size: 12px;
+  line-height: 20px;
+  color: #cccccc;
+}
+
+#leadership .container .container-cards .container-card .text p {
+  width: 93%;
+  font-family: Mulish;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 27px;
+  color: gray;
+}
+
+#leadership .container .container-cards .container-card .text .icon {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  gap: 5px;
+  -webkit-box-pack: center;
+      -ms-flex-pack: center;
+          justify-content: center;
+  font-size: 20px;
+  border-radius: 50px;
+  color: gray;
+}
+
+.services {
+  text-align: center;
+  padding: 60px 0;
+}
+
+.services__subtitle {
+  color: #ff6b00;
+  letter-spacing: 2px;
+  font-size: 14px;
+  margin-bottom: 10px;
+}
+
+.services__title {
+  font-size: 32px;
+  font-weight: 700;
+  margin-bottom: 40px;
+  color: #111;
+}
+
+.services__grid {
+  max-width: 1000px;
+  margin: auto;
+  display: -ms-grid;
+  display: grid;
+  -ms-grid-columns: (1fr)[3];
+      grid-template-columns: repeat(3, 1fr);
+  gap: 40px;
+}
+
+.service-card {
+  text-align: left;
+}
+
+.service-card__icon {
+  font-size: 32px;
+  color: #ff6b00;
+}
+
+.service-card__title {
+  font-size: 18px;
+  margin: 15px 0;
+  font-weight: 600;
+}
+
+.service-card__text {
+  font-size: 14px;
+  color: #666;
+  line-height: 1.6;
+  margin-bottom: 15px;
+}
+
+.service-card__link {
+  color: #ff6b00;
+  font-weight: 600;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+@media (max-width: 768px) {
+  .services__grid {
+    -ms-grid-columns: 1fr;
+        grid-template-columns: 1fr;
+  }
+}
+
+@media screen and (min-width: 300px) and (max-width: 576px) {
+  header {
+    width: 100%;
+  }
+  header .container {
+    width: 95%;
+  }
+  header .container .top .numandmail {
+    display: none;
+  }
+  header .container .top .icon {
+    color: orangered;
+  }
+  header .container .bottom nav {
+    display: none;
+  }
+  header .container .bottom .bars {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+  }
+  #leadership .container {
+    width: 95%;
+  }
+  #leadership .container .container-cards {
+    -ms-flex-wrap: wrap;
+        flex-wrap: wrap;
+    gap: 30px;
+  }
+  #leadership .container .container-cards .container-card {
+    width: 70%;
+  }
+}
+
+#testimon {
+  width: 100%;
+  height: 500px;
+}
+
+#testimon .container {
+  margin-top: 100px;
+  width: 100%;
+  height: 500px;
+}
+
+#testimon .container .info {
+  margin: 0 auto;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: center;
+      -ms-flex-pack: center;
+          justify-content: center;
+  -ms-flex-line-pack: center;
+      align-content: center;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: column;
+          flex-direction: column;
+}
+
+#testimon .container .info img {
+  gap: 110px;
+  margin-top: 20px;
+  width: 13%;
+  margin: 0 auto;
+  border-radius: 50%;
+}
+
+#testimon .container .info span {
+  gap: 110px;
+  font-style: italic;
+  color: #808080;
+  margin-top: 30px;
+  margin: 0 auto;
+  width: 50%;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: center;
+      -ms-flex-pack: center;
+          justify-content: center;
+  text-align: center;
+  height: auto;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: column;
+          flex-direction: column;
+  font-size: 24px;
+  font-weight: 400;
+  line-height: 41px;
+}
+
+#testimon .container .info h1 {
+  font-family: "Poppins", sans-serif;
+  margin: 0 auto;
+  width: 30%;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: center;
+      -ms-flex-pack: center;
+          justify-content: center;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  height: 10px;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: column;
+          flex-direction: column;
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 16px;
+  margin-top: 10px;
+}
+
+#testimon .container .text {
+  margin: 0 auto;
+  width: 30%;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: center;
+      -ms-flex-pack: center;
+          justify-content: center;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  height: 100px;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: column;
+          flex-direction: column;
+}
+
+#testimon .container .text h3 {
+  font-family: "Poppins", sans-serif;
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 16px;
+  color: #ADB5C3;
+}
+
+#testimon .container .text h2 {
+  font-family: "Poppins", sans-serif;
+  font-size: 40px;
+  font-weight: 900;
+  line-height: 48px;
+}
+
+@media screen and (min-width: 300px) and (max-width: 576px) {
+  #testimon .container {
+    width: 100%;
+  }
+  #testimon .container .text {
+    width: auto;
+  }
+  #testimon .container .info img {
+    width: 40%;
+  }
+  #testimon .container .info span {
+    font-family: "Poppins", sans-serif;
+    width: auto;
+    font-size: 20px;
+    text-align: center;
+  }
+  #testimon .container .info h1 {
+    font-family: "Poppins", sans-serif;
+    width: 100%;
+    font-size: 20px;
+  }
+}
+
+.product {
+  width: 100%;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  -webkit-box-pack: center;
+      -ms-flex-pack: center;
+          justify-content: center;
+}
+
+.product .container {
+  width: 90%;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  -webkit-box-pack: center;
+      -ms-flex-pack: center;
+          justify-content: center;
+}
+
+.product .container .product-text {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: column;
+          flex-direction: column;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  -webkit-box-pack: center;
+      -ms-flex-pack: center;
+          justify-content: center;
+  gap: 20px;
+  margin-bottom: 30px;
+}
+
+.product .container span {
+  color: #adb5bd;
+  font-size: 13px;
+  font-weight: 700;
+  font-family: "Roboto";
+}
+
+.product .container h1 {
+  color: black;
+  font-size: 40px;
+  font-weight: 900;
+  font-family: "Roboto";
+}
+
+.product .container p {
+  color: #adb5bd;
+  font-size: 16px;
+  font-weight: 400;
+  font-family: "Roboto";
+  width: 60%;
+  text-align: center;
+}
+
+.product .container .product-cards {
+  width: 100%;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  -webkit-box-pack: justify;
+      -ms-flex-pack: justify;
+          justify-content: space-between;
+  gap: 10px;
+  -ms-flex-wrap: wrap;
+      flex-wrap: wrap;
+}
+
+.product .container .product-cards .cards {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  -webkit-box-pack: center;
+      -ms-flex-pack: center;
+          justify-content: center;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: column;
+          flex-direction: column;
+  gap: 10px;
+  width: 30%;
+  margin-bottom: 30px;
+}
+
+.product .container .product-cards .cards .image {
+  width: 100%;
+}
+
+.product .container .product-cards .cards .image img {
+  width: 100%;
+}
+
+.product .container .product-cards .cards .cards-text {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  -webkit-box-pack: center;
+      -ms-flex-pack: center;
+          justify-content: center;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: column;
+          flex-direction: column;
+  gap: 10px;
+}
+
+.product .container .product-cards .cards .cards-text h1 {
+  font-family: "Roboto";
+  font-size: 18px;
+  font-weight: 500;
+}
+
+.product .container .product-cards .cards .cards-text .icons i:hover {
+  background-color: orange;
+}
+
+.product .container .product-cards .cards .cards-text p {
+  font-family: "Roboto";
+  font-size: 13px;
+  font-weight: 400;
+  color: gray;
+}
+
+.product .container .product-cards .cards .cards-text .btns {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  -webkit-box-pack: center;
+      -ms-flex-pack: center;
+          justify-content: center;
+  gap: 10px;
+}
+
+.product .container .product-cards .cards .cards-text .btns button {
+  width: 130px;
+  height: 30px;
+}
+
+.product .container .product-cards .cards .cards-text .btns .first {
+  background-color: black;
+  color: white;
+  font-size: 12px;
+  font-weight: 900;
+  font-family: "Roboto";
+  cursor: pointer;
+}
+
+.product .container .product-cards .cards .cards-text .btns .first:hover {
+  background-color: orange;
+}
+
+.product .container .product-cards .cards .cards-text .btns .second-btn {
+  background-color: white;
+  color: black;
+  font-size: 12px;
+  font-weight: 900;
+  font-family: "Roboto";
+  cursor: pointer;
+}
+
+.product .container .product-cards .cards .cards-text .btns .second-btn:hover {
+  color: white;
+  background-color: black;
+}
+
+@media screen and (min-width: 300px) and (max-width: 576px) {
+  .product .container .product-cards {
+    -webkit-box-pack: center;
+        -ms-flex-pack: center;
+            justify-content: center;
+  }
+  .product .container .product-cards .cards {
+    width: 80%;
+  }
+}
